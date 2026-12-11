@@ -1,0 +1,6 @@
+{
+  "name": "FalaFácil Kids",
+  "description": "Área de membros exclusiva com desenhos animados educativos, músicas e atividades para estimular a consciência fonológica e o desenvolvimento da fala de crianças de 2 a 4 anos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
